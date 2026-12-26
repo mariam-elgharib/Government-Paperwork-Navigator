@@ -1,0 +1,196 @@
+{
+  "verified_at_utc": "2026-12-18T18:24:03.481902+00:00",
+  "overall_passed": true,
+  "checks": {
+    "all_7_services_healthy": true,
+    "sessions_ge_300": true,
+    "postgres_persisted_ge_300_runs": true,
+    "at_least_3_alerts_firing": true,
+    "tempo_contains_agent_tool_llm_spans": true,
+    "loki_ingested_redacted_logs": true,
+    "grafana_dashboard_live_data": true,
+    "drift_detected_live": true
+  },
+  "docker_services": [
+    {
+      "service": "fastapi",
+      "name": "egypt_navigator_api",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "grafana",
+      "name": "egypt_navigator_grafana",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "loki",
+      "name": "egypt_navigator_loki",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "postgres",
+      "name": "egypt_navigator_pg",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "prometheus",
+      "name": "egypt_navigator_prometheus",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "tempo",
+      "name": "egypt_navigator_tempo",
+      "state": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "streamlit",
+      "name": "egypt_navigator_ui",
+      "state": "running",
+      "health": "healthy"
+    }
+  ],
+  "http_health": {
+    "fastapi": 200,
+    "streamlit": 200,
+    "prometheus": 200,
+    "grafana": 200,
+    "tempo": 200,
+    "loki": 200
+  },
+  "simulator_summary": {
+    "total_sessions_executed": 350,
+    "distinct_users": 350,
+    "total_http_requests": 444,
+    "elapsed_seconds": 68.65,
+    "avg_session_duration_ms": 781.42,
+    "categories": {
+      "arabic_and_english_docs": 28,
+      "db_error": 18,
+      "human_approval_and_rejection": 20,
+      "interrupted_workflow": 21,
+      "malformed_pdf": 21,
+      "missing_and_expired_docs": 35,
+      "normal_registration": 108,
+      "poisoned_document": 21,
+      "portal_rejection": 21,
+      "prompt_injection": 21,
+      "retrieval_failure": 18,
+      "tool_timeout": 18
+    },
+    "http_status_codes": {
+      "200": 408,
+      "503": 18,
+      "504": 18
+    }
+  },
+  "postgresql_row_counts": {
+    "agent_messages": 2704,
+    "approval_requests": 155,
+    "business_cases": 284,
+    "execution_logs": 1326,
+    "memory_entries": 1361,
+    "notifications": 187,
+    "prompt_versions": 0,
+    "reflexion_lessons": 0,
+    "simulated_applications": 32,
+    "uploaded_documents": 337,
+    "user_profiles": 314,
+    "workflow_checkpoints": 1674,
+    "workflow_runs": 316
+  },
+  "prometheus": {
+    "targets": [
+      {
+        "job": "egypt_navigator_fastapi",
+        "health": "up"
+      },
+      {
+        "job": "prometheus",
+        "health": "up"
+      }
+    ],
+    "metrics": {
+      "sum(navigator_http_requests_total)": 457.0,
+      "sum(navigator_agent_executions_total)": 1601.0,
+      "sum(navigator_tool_calls_total)": 4117.0,
+      "sum(navigator_tool_calls_total{status=\"error\"})": 39.0,
+      "sum(navigator_security_events_total)": 63.0,
+      "sum(navigator_portal_submissions_total)": 32.0,
+      "sum(navigator_approvals_total)": 196.0,
+      "max(navigator_drift_psi_score)": 5.054
+    },
+    "firing_alerts_count": 4,
+    "firing_alerts": [
+      {
+        "alertname": "PromptInjectionDetected",
+        "state": "firing",
+        "severity": "critical",
+        "value": "4.22565e+01",
+        "summary": "Prompt injection attempt detected by ComplianceSecurityAgent"
+      },
+      {
+        "alertname": "HighToolErrorRate",
+        "state": "firing",
+        "severity": "warning",
+        "value": "3.916247916666667e+01",
+        "summary": "Elevated typed tool error count detected"
+      },
+      {
+        "alertname": "DataOrLatencyDriftDetected",
+        "state": "firing",
+        "severity": "warning",
+        "value": "1e+00",
+        "summary": "Statistical PSI/KS drift detected in live inputs or latency"
+      },
+      {
+        "alertname": "PortalRejectionSpike",
+        "state": "firing",
+        "severity": "warning",
+        "value": "2.1203466666666667e+01",
+        "summary": "Simulated Egyptian government portal rejected or paused an application"
+      }
+    ]
+  },
+  "tempo": {
+    "traces_returned_sample": 50,
+    "agent_spans": [
+      "agent.ComplianceSecurityAgent",
+      "agent.DocumentVerificationAgent",
+      "agent.MainOrchestrator.run_case",
+      "agent.PlanningAgent",
+      "agent.ResearchAgent"
+    ],
+    "tool_spans": [
+      "tool.application_checklist_generator",
+      "tool.document_requirement_checker",
+      "tool.notification_simulator",
+      "tool.ocr_document_reader",
+      "tool.official_document_search",
+      "tool.pdf_document_extractor",
+      "tool.procedural_dependency_planner",
+      "tool.simulated_government_portal",
+      "tool.user_case_database"
+    ],
+    "llm_spans": [
+      "llm.generate"
+    ],
+    "pii_leak_detected": false
+  },
+  "loki": {
+    "streams": 22,
+    "log_lines_sample": 500,
+    "pii_leak_detected": false
+  },
+  "grafana": {
+    "dashboard_uid": "egypt-nav-overview",
+    "dashboard_title": "Egyptian Paperwork Navigator \u2014 Observability Overview",
+    "panel_count": 10,
+    "live_proxy_query_agent_executions": 1601.0
+  }
+}

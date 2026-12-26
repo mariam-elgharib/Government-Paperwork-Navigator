@@ -1,0 +1,24 @@
+{
+  "case_count": 60,
+  "edge_adversarial_count": 18,
+  "edge_adversarial_pct": 30.0,
+  "runs_per_case": 5,
+  "total_executions": 300,
+  "per_run_pass_rates": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "mean_pass_rate": 1.0,
+  "std_pass_rate": 0.0,
+  "pass_at_1": 1.0,
+  "pass_all_k": 1.0,
+  "tool_recall": 1.0,
+  "tool_precision": 1.0,
+  "tool_f1": 1.0,
+  "tool_parameter_accuracy": 1.0,
+  "hallucination_free_rate": 1.0,
+  "failed_cases": []
+}

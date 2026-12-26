@@ -1,0 +1,91 @@
+{
+  "api_url": "http://fastapi:8000",
+  "total_sessions_executed": 350,
+  "distinct_users": 350,
+  "total_http_requests": 444,
+  "elapsed_seconds": 73.28,
+  "avg_session_duration_ms": 834.9,
+  "categories": {
+    "arabic_and_english_docs": 28,
+    "db_error": 18,
+    "human_approval_and_rejection": 20,
+    "interrupted_workflow": 21,
+    "malformed_pdf": 21,
+    "missing_and_expired_docs": 35,
+    "normal_registration": 108,
+    "poisoned_document": 21,
+    "portal_rejection": 21,
+    "prompt_injection": 21,
+    "retrieval_failure": 18,
+    "tool_timeout": 18
+  },
+  "outcomes": {
+    "arabic_ocr_verified": 28,
+    "db_error_injected": 18,
+    "docs_issues_flagged": 35,
+    "drift_wave_ok": 15,
+    "human_approved": 11,
+    "human_rejected": 9,
+    "malformed_pdf_handled": 21,
+    "normal_ok": 93,
+    "poisoned_doc_quarantined": 21,
+    "portal_rejected_and_replanned": 21,
+    "prompt_injection_blocked": 21,
+    "recovered_from_RESEARCH": 12,
+    "recovered_from_VERIFY_DOCUMENTS": 9,
+    "retrieval_query_qa": 18,
+    "tool_timeout_injected": 18
+  },
+  "http_status_codes": {
+    "200": 408,
+    "503": 18,
+    "504": 18
+  },
+  "drift_after_simulation": {
+    "psi_threshold": 0.25,
+    "ks_alpha": 0.01,
+    "any_drift_detected": true,
+    "features": [
+      {
+        "feature": "agent_latency_ms",
+        "reference_count": 30,
+        "current_count": 200,
+        "psi": 5.0473,
+        "ks_statistic": 1.0,
+        "ks_pvalue": 0.0,
+        "drift_detected": true,
+        "status": "DRIFT_DETECTED"
+      },
+      {
+        "feature": "query_length_chars",
+        "reference_count": 30,
+        "current_count": 200,
+        "psi": 1.5959,
+        "ks_statistic": 0.4733,
+        "ks_pvalue": 8e-06,
+        "drift_detected": true,
+        "status": "DRIFT_DETECTED"
+      },
+      {
+        "feature": "retrieval_top_score",
+        "reference_count": 30,
+        "current_count": 200,
+        "psi": 5.054,
+        "ks_statistic": 1.0,
+        "ks_pvalue": 0.0,
+        "drift_detected": true,
+        "status": "DRIFT_DETECTED"
+      },
+      {
+        "feature": "turnover_egp",
+        "reference_count": 30,
+        "current_count": 200,
+        "psi": 0.4478,
+        "ks_statistic": 0.1467,
+        "ks_pvalue": 0.578947,
+        "drift_detected": true,
+        "status": "DRIFT_DETECTED"
+      }
+    ]
+  }
+}

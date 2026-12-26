@@ -1,0 +1,33 @@
+# Secrets & local environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+*secret*.json
+
+# Uploaded user files & local databases
+data/uploads/
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Local logs & backup archives
+*.log
+*_backup_*.zip

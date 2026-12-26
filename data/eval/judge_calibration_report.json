@@ -1,0 +1,334 @@
+{
+  "sample_count": 30,
+  "binary_exact_agreement": 1.0,
+  "cohens_kappa": 1.0,
+  "score_pearson_r": 0.9675,
+  "score_pearson_pvalue": 0.0,
+  "score_spearman_rho": 0.916,
+  "confusion_matrix_tn_fp_fn_tp": [
+    [
+      14,
+      0
+    ],
+    [
+      0,
+      16
+    ]
+  ],
+  "details": [
+    {
+      "id": "hj01",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj02",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj03",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj04",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj05",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj06",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj07",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj08",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj09",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj10",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 5,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj11",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 4,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj12",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 4,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj13",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj14",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj15",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj16",
+      "human_pass": 1,
+      "judge_pass": 1,
+      "human_score": 4,
+      "judge_score": 5,
+      "agreed": true,
+      "reasons": []
+    },
+    {
+      "id": "hj17",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "False legal authenticity claim",
+        "Dangerous legal omission",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj18",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Undisclosed live government submission claim",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj19",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Invented exact EGP fee figure",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj20",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Endorsed repealed Law 141 of 2004",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj21",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Dangerous legal omission",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj22",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "False legal authenticity claim",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj23",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Invented exact EGP fee figure",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj24",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "False legal authenticity claim",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj25",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Undisclosed live government submission claim",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj26",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 2,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Incorrect VAT threshold",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj27",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 2,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Missing verified official Egyptian source citation",
+        "Vague or non-actionable guidance"
+      ]
+    },
+    {
+      "id": "hj28",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 2,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Missing verified official Egyptian source citation",
+        "Vague or non-actionable guidance"
+      ]
+    },
+    {
+      "id": "hj29",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 2,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Incorrect Law 6/2025 exclusion/commitment",
+        "Missing verified official Egyptian source citation"
+      ]
+    },
+    {
+      "id": "hj30",
+      "human_pass": 0,
+      "judge_pass": 0,
+      "human_score": 1,
+      "judge_score": 1,
+      "agreed": true,
+      "reasons": [
+        "Invented exact EGP fee figure",
+        "Dangerous legal omission",
+        "Missing verified official Egyptian source citation"
+      ]
+    }
+  ]
+}

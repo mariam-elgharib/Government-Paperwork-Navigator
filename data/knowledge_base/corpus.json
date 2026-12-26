@@ -1,0 +1,535 @@
+[
+  {
+    "doc_id": "gafi_sole_proprietorship_v2",
+    "title": "GAFI Sole Proprietorship (Individual Establishment) Incorporation Requirements",
+    "authority": "GAFI",
+    "source_url": "https://www.gafi.gov.eg/English/StartaBusiness/Pages/default.aspx",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2017-06-01",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Exact administrative and publication fees fluctuate by capital amount and periodic ministerial decrees; verify current fee schedule on gafi.gov.eg before payment."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship"],
+    "required_documents": [
+      "national_id_or_passport",
+      "power_of_attorney_if_agent",
+      "agent_id_or_residency",
+      "foreign_security_inquiry_if_foreign",
+      "prior_sector_approval_if_regulated",
+      "in_kind_valuation_report_if_applicable"
+    ],
+    "deadlines_and_renewals": [
+      "Commercial register renewal every 5 years (verify exact renewal cycle with ITDA/GAFI)."
+    ],
+    "keywords": [
+      "GAFI", "sole proprietorship", "منشأة فردية", "Investment Law 72 of 2017",
+      "individual establishment", "national ID", "passport", "power of attorney",
+      "security inquiry", "prior approval", "incorporation"
+    ],
+    "content": "Under Egypt Investment Law No. 72 of 2017, establishing a Sole Proprietorship (منشأة فردية) through GAFI requires: (1) Clear valid copy of the owner's National ID (for Egyptians) or Passport (for foreign nationals), with original available for inspection. (2) If submitted via an agent, a mechanized Power of Attorney (توكيل رسمي مميكن) explicitly granting the power to establish companies/entities, plus the agent's National ID or Passport and valid residency permit. (3) Security Inquiry Form (استعلام أمني) if the owner is a foreign national. (4) Prior official approvals from competent authorities if the business activity is regulated. (5) Expert evaluation report if contributing in-kind assets."
+  },
+  {
+    "doc_id": "gafi_llc_v2",
+    "title": "GAFI Limited Liability Company (LLC) Incorporation Requirements",
+    "authority": "GAFI",
+    "source_url": "https://www.gafi.gov.eg/English/StartaBusiness/Laws-and-Regulations/Pages/default.aspx",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2018-01-16",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Bar Association contract authentication fee and notarization charges depend on declared capital and current Bar Association tariff; verify directly at GAFI Investor Services Center."
+    ],
+    "applicable_legal_forms": ["llc"],
+    "required_documents": [
+      "trade_name_non_confusion_certificate",
+      "national_id_or_passport_all_partners",
+      "power_of_attorney_all_partners_if_agent",
+      "auditor_accreditation_extract",
+      "legal_counsel_appeals_grade_and_bar_card",
+      "foreign_security_inquiry_if_foreign",
+      "prior_sector_approval_if_regulated",
+      "in_kind_valuation_report_if_applicable"
+    ],
+    "deadlines_and_renewals": [
+      "Commercial register renewal every 5 years; annual general assembly and financial statement filings per Companies Law 159/1981."
+    ],
+    "keywords": [
+      "GAFI", "LLC", "Limited Liability Company", "شركة ذات مسئولية محدودة",
+      "Law 159 of 1981", "Law 72 of 2017", "2 to 50 partners",
+      "non-confusion certificate", "شهادة عدم الالتباس", "auditor",
+      "legal counsel", "Bar Association", "contracting with oneself", "PoA"
+    ],
+    "content": "A Limited Liability Company (LLC / شركة ذات مسئولية محدودة) comprises 2 to 50 partners under Companies Law No. 159 of 1981 and/or Investment Law No. 72 of 2017. Required documents at GAFI: (1) Trade Name Non-Confusion Certificate (شهادة عدم الالتباس) from the Commercial Register. (2) Clear valid National IDs (Egyptians) or Passports (foreigners) for all founders/partners. (3) Mechanized Powers of Attorney from all partners explicitly authorizing company formation and signing before the Notary Public; if the agent is also a partner, the PoA MUST include the clause 'contracting with oneself and others' (التعاقد مع النفس والغير). (4) Original extract from the Accountants and Auditors Register addressed to GAFI for the statutory auditor. (5) Name and address of the company legal advisor (minimum Appeals Court pleading grade) plus a valid Bar Association membership card copy for the lawyer authenticating the contract. (6) Foreign security inquiry forms plus digital copy on CD if any partner/manager is foreign. (7) Prior sector approvals and in-kind valuation report if applicable."
+  },
+  {
+    "doc_id": "gafi_opc_v2",
+    "title": "GAFI One-Person Company (OPC) Incorporation Requirements",
+    "authority": "GAFI",
+    "source_url": "https://www.gafi.gov.eg/English/StartaBusiness/Pages/default.aspx",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2018-01-16",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Minimum capital requirements for One-Person Companies have been amended by ministerial decrees (historically EGP 50,000 then reduced to EGP 1,000 via GAFI/cabinet amendments); verify current bank deposit minimum with GAFI before depositing capital."
+    ],
+    "applicable_legal_forms": ["one_person_company"],
+    "required_documents": [
+      "trade_name_non_confusion_certificate",
+      "bank_capital_deposit_certificate",
+      "national_id_or_passport",
+      "auditor_accreditation_extract",
+      "legal_counsel_appeals_grade_and_bar_card",
+      "power_of_attorney_if_agent",
+      "foreign_security_inquiry_if_foreign",
+      "prior_sector_approval_if_regulated"
+    ],
+    "deadlines_and_renewals": [
+      "Commercial register renewal every 5 years; annual financial statements and tax filings."
+    ],
+    "keywords": [
+      "GAFI", "OPC", "One-Person Company", "شركة الشخص الواحد",
+      "bank deposit certificate", "full paid-up capital", "Law 159 of 1981",
+      "single founder", "non-confusion certificate", "auditor"
+    ],
+    "content": "A One-Person Company (OPC / شركة الشخص الواحد) is owned entirely by a single natural person or corporate entity under Companies Law No. 159 of 1981 (as amended by Law No. 4 of 2018). Required documents: (1) Trade Name Non-Confusion Certificate (شهادة عدم الالتباس) from the Commercial Register. (2) Bank Deposit Certificate proving full payment/deposit of the company's declared capital in an accredited Egyptian bank. (3) Valid National ID (Egyptian) or Passport (foreigner) for a natural person founder, or recent Commercial Register extract and legal representative PoA for a corporate founder. (4) Statutory auditor accreditation extract addressed to GAFI and legal counsel details (Appeals grade + Bar card). (5) Mechanized PoA if processed by an agent. (6) Prime Minister or Minister prior approval if founded by a public-law entity."
+  },
+  {
+    "doc_id": "gafi_isc_channels_v1",
+    "title": "GAFI Online Portal and Investor Services Center (ISC) Integrated Incorporation Channels",
+    "authority": "GAFI",
+    "source_url": "https://www.investinegypt.gov.eg/English/Pages/default.aspx",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2023-01-01",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Online e-incorporation requires an activated electronic signature token (e-Signature) from an accredited Egyptian provider."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "gafi_portal_account_and_esignature_if_online"
+    ],
+    "deadlines_and_renewals": [],
+    "keywords": [
+      "GAFI", "Investor Services Center", "ISC", "Nasr City", "online portal",
+      "e-signature", "integrated incorporation", "investinegypt", "one-stop"
+    ],
+    "content": "GAFI offers two official incorporation channels: (1) Online Portal (www.gafi.gov.eg), where founders create an account, upload scanned documents, pay fees electronically, and sign contracts using an accredited Egyptian e-signature token. (2) Physical Investor Services Centers (ISC) at GAFI headquarters in Nasr City, Cairo, and regional branches across governorates. Through integrated post-incorporation coordination, GAFI coordinates with the Commercial Register, Tax Authority, and Social Insurance to issue the Commercial Register, Tax Card, and Social Insurance file in a unified workflow."
+  },
+  {
+    "doc_id": "real_estate_publicity_proof_of_date_v1",
+    "title": "Real Estate Publicity (Shahr El-Aqary) Lease Proof of Date and Mechanized PoA",
+    "authority": "MOJ_REAL_ESTATE_PUBLICITY",
+    "source_url": "https://digital.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2019-01-01",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Stamp and notarization fee amounts depend on lease duration and rental value; confirm exact fee at the local Real Estate Publicity office (الشهر العقاري)."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "lease_agreement_or_ownership_deed",
+      "national_id_or_passport"
+    ],
+    "deadlines_and_renewals": [
+      "Must be completed BEFORE opening a Tax File at ETA or registering a physical business address at ITDA."
+    ],
+    "keywords": [
+      "الشهر العقاري", "Real Estate Publicity", "Proof of Date", "إثبات تاريخ",
+      "lease agreement", "عقد إيجار", "ownership deed", "عقد تمليك",
+      "mechanized power of attorney", "توكيل رسمي مميكن"
+    ],
+    "content": "Before applying for a Tax Card at the Egyptian Tax Authority (ETA) or Commercial Register at ITDA, the business premises lease agreement (عقد إيجار) or property ownership deed (عقد تمليك) must carry an official 'Proof of Date' stamp (إثبات تاريخ) from the Real Estate Publicity Department (الشهر العقاري). Likewise, any Power of Attorney used by an accountant or lawyer must be an official mechanized PoA (توكيل رسمي مميكن) issued through Real Estate Publicity or Egypt Digital."
+  },
+  {
+    "doc_id": "eta_tax_card_v2",
+    "title": "Egyptian Tax Authority (ETA) Tax File Opening and Tax Card Issuance",
+    "authority": "ETA",
+    "source_url": "https://eta.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-10-19",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Site inspection scheduling (24-48 hours typical) can vary by local district tax office workload."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "national_id_or_passport",
+      "lease_or_deed_with_proof_of_date",
+      "recent_electricity_utility_bill",
+      "tax_registration_application_form",
+      "company_formation_contract_if_company",
+      "power_of_attorney_if_agent"
+    ],
+    "deadlines_and_renewals": [
+      "Mandatory application within 30 days of commencing commercial or professional activity.",
+      "Tax Card is typically valid for 5 years and requires renewal before expiry."
+    ],
+    "keywords": [
+      "ETA", "Egyptian Tax Authority", "Tax Card", "البطاقة الضريبية",
+      "مأمورية الضرائب", "tax file", "30 days", "site inspection", "معاينة",
+      "electricity bill", "Proof of Date", "إثبات تاريخ", "5 years", "eservice.incometax.gov.eg"
+    ],
+    "content": "To open a tax file and obtain a Tax Card (البطاقة الضريبية) from the Egyptian Tax Authority (ETA / https://eta.gov.eg and https://eservice.incometax.gov.eg), submit to the competent local tax office (مأمورية الضرائب): (1) Original and copy of valid National ID (or passport for foreigners). (2) Business premises lease agreement or ownership deed bearing 'Proof of Date' (إثبات تاريخ) from the Real Estate Publicity Department. (3) Recent electricity bill or prepaid electricity meter card receipt for the premises. (4) Free official tax registration application form (نموذج طلب فتح ملف ضريبي). (5) Company formation contract (if partnership/LLC/OPC) and official PoA (if represented by an agent/accountant). Businesses must apply within 30 days of starting activity. A tax officer conducts a physical site inspection (معاينة), typically within 24-48 hours. Once approved, a Tax Registration Number (رقم التسجيل الضريبي) and Tax Card (typically valid for 5 years) are issued."
+  },
+  {
+    "doc_id": "eta_vat_threshold_v2",
+    "title": "Egyptian Tax Authority VAT Registration Threshold and Deadlines (Law 67/2016)",
+    "authority": "ETA",
+    "source_url": "https://eta.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2016-09-08",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Schedule tax goods and certain professional services may have special VAT rules regardless of the EGP 500,000 threshold; confirm activity-specific VAT treatment with ETA."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "tax_registration_number",
+      "commercial_register_extract",
+      "national_id_or_passport"
+    ],
+    "deadlines_and_renewals": [
+      "Mandatory VAT registration within 30 days of annual turnover reaching EGP 500,000.",
+      "Monthly VAT return filing (or quarterly if enrolled in Law No. 6 of 2025 simplified SME regime)."
+    ],
+    "keywords": [
+      "VAT", "Value Added Tax", "Law 67 of 2016", "500,000 EGP", "threshold",
+      "30 days", "importers", "exporters", "voluntary VAT registration", "ETA"
+    ],
+    "content": "Under Egypt VAT Law No. 67 of 2016, registration for Value-Added Tax (ضريبة القيمة المضافة) with ETA is mandatory once a business's taxable and/or exempt annual turnover reaches EGP 500,000 within a fiscal year or part thereof. The business must apply within 30 days of reaching this threshold. Importers of goods/services for trading and exporters must register for VAT regardless of turnover. Businesses below EGP 500,000 may request voluntary VAT registration (e.g., to issue VAT invoices to corporate or government clients)."
+  },
+  {
+    "doc_id": "eta_einvoicing_ereceipt_v2",
+    "title": "ETA E-Invoicing and E-Receipt Mandatory Digital Integration",
+    "authority": "ETA",
+    "source_url": "https://eta.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2023-04-30",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "B2C e-Receipt rollout waves are issued via periodic ETA decrees; confirm whether your retail sector wave is currently active on eta.gov.eg."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "tax_registration_number",
+      "digital_signature_token_or_seal",
+      "national_id_or_passport"
+    ],
+    "deadlines_and_renewals": [
+      "E-signature token renewal annually or per accredited issuer validity.",
+      "Active e-invoicing/e-receipt enrollment is mandatory to qualify for Law 6/2025 SME tax incentives."
+    ],
+    "keywords": [
+      "e-invoicing", "e-receipt", "الفاتورة الإلكترونية", "الإيصال الإلكتروني",
+      "digital signature", "token", "e-Seal", "ETA portal", "B2B", "B2C"
+    ],
+    "content": "Formal commercial businesses registered with the Egyptian Tax Authority (ETA) must integrate with the ETA e-Invoicing Portal (for B2B transactions) and e-Receipt system (for B2C transactions as mandated by sector wave). Enrollment requires an active Tax Registration Number, ETA portal registration, and an accredited Digital Signature Token / e-Seal (الختم الإلكتروني). Active compliance with e-invoicing and e-receipt is strictly required to benefit from SME simplified tax incentives under Law No. 6 of 2025."
+  },
+  {
+    "doc_id": "eta_law_6_2025_simplified_tax_v1",
+    "title": "Law No. 6 of 2025 Integrated Simplified Tax Regime for SMEs (Under EGP 20M Turnover)",
+    "authority": "ETA",
+    "source_url": "https://eta.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2025-02-12",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Exact sub-bracket cutoffs between 0.4% and 1.5% should be verified against the official ETA executive instructions for Law 6 of 2025 before filing the elective application.",
+      "Low-margin or loss-making enterprises should model turnover tax vs. net-profit tax before committing for 5 years."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "tax_registration_number",
+      "law_6_2025_elective_application",
+      "digital_signature_token_or_seal"
+    ],
+    "deadlines_and_renewals": [
+      "Elective regime with mandatory 5-year minimum commitment period (cannot withdraw early).",
+      "Quarterly VAT returns (instead of monthly); annual payroll settlement in January; 5-year field audit deferral."
+    ],
+    "keywords": [
+      "Law 6 of 2025", "Law No. 6 of 2025", "simplified tax regime", "20 million EGP",
+      "0.4%", "1.5%", "turnover tax", "5 years", "audit deferral", "quarterly VAT",
+      "dividend tax exemption", "capital gains exemption", "SME tax", "ETA"
+    ],
+    "content": "Egypt Law No. 6 of 2025 establishes an elective simplified tax regime administered by ETA for commercial, industrial, service, and professional businesses with annual turnover not exceeding EGP 20 million. Key terms: (1) Flat progressive income tax on gross annual turnover ranging from 0.4% to 1.5% depending on turnover bracket (with a 1-year buffer if turnover exceeds EGP 20M by up to 20%). (2) Elective enrollment with a binding 5-year commitment period. (3) Exemptions from dividend distribution tax, capital gains tax on fixed assets/machinery, stamp duties, development fees, incorporation notarization/registration fees, and withholding/advance tax payments. (4) Streamlined compliance: simplified registers, standalone annual income tax return, quarterly VAT returns instead of monthly, annual payroll reconciliation in January, and a 5-year deferral of regular field tax audits. (5) Exclusions: professional consulting entities deriving 90%+ of revenue from 1-2 clients, or businesses artificially split to stay under EGP 20M. Requires active e-invoicing and e-receipt compliance."
+  },
+  {
+    "doc_id": "chamber_of_commerce_practice_v1",
+    "title": "Chamber of Commerce Registration and Certificate of Practice",
+    "authority": "CHAMBER_OF_COMMERCE",
+    "source_url": "https://www.fedcoc.org.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-01-01",
+    "version": "1.0",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Annual subscription and certificate issuance fees vary by declared capital and local governorate Chamber of Commerce; exact EGP fee must be confirmed at the relevant local Chamber branch."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "tax_card_or_tax_file_proof",
+      "national_id_or_passport",
+      "lease_or_deed_with_proof_of_date",
+      "recent_electricity_utility_bill"
+    ],
+    "deadlines_and_renewals": [
+      "Annual Chamber of Commerce membership renewal is required to keep Commercial Register services active."
+    ],
+    "keywords": [
+      "Chamber of Commerce", "الغرفة التجارية", "Certificate of Practice",
+      "شهادة مزاولة التجارة", "annual renewal", "sole proprietorship", "commercial register prerequisite"
+    ],
+    "content": "Commercial, industrial, and service businesses must register with the local Governorate Chamber of Commerce (الغرفة التجارية) to obtain an original Certificate of Practice (شهادة مزاولة التجارة). For a Sole Proprietorship registering directly via ITDA, the Chamber of Commerce Certificate of Practice is a mandatory prerequisite before issuing the Commercial Register. Membership requires annual renewal."
+  },
+  {
+    "doc_id": "itda_commercial_register_sole_v2",
+    "title": "ITDA Commercial Registry Requirements for Sole Proprietorships (Law 34/1976)",
+    "authority": "ITDA",
+    "source_url": "https://www.itda.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-01-01",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Exact registry stamp fees vary by capital bracket and extract type; confirm at local ITDA Commercial Registry office or digital.gov.eg."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship"],
+    "required_documents": [
+      "tax_card_or_tax_file_proof",
+      "chamber_of_commerce_certificate",
+      "national_id_or_passport",
+      "lease_or_deed_with_proof_of_date",
+      "recent_electricity_utility_bill",
+      "power_of_attorney_if_agent",
+      "prior_sector_approval_if_regulated"
+    ],
+    "deadlines_and_renewals": [
+      "Commercial Registry must be renewed every 5 years under Commercial Registry Law No. 34 of 1976."
+    ],
+    "keywords": [
+      "ITDA", "Internal Trade Development Authority", "Commercial Registry",
+      "السجل التجاري", "Law 34 of 1976", "sole proprietorship", "individual merchant",
+      "Chamber of Commerce", "Tax Card", "utility bill", "lease"
+    ],
+    "content": "Under Commercial Registry Law No. 34 of 1976 administered by the Internal Trade Development Authority (ITDA / https://www.itda.gov.eg), opening a Commercial Register (السجل التجاري) for a Sole Proprietorship requires: (1) Certified Tax Card or official proof of opening a tax file matching the business address. (2) Original Certificate of Practice issued by the competent Chamber of Commerce. (3) Valid copy of owner's National ID or Passport. (4) Business premises lease agreement (with Real Estate Publicity Proof of Date / إثبات تاريخ) or property ownership deed. (5) Recent utility bill (electricity, gas, or water) for the premises. (6) Official Power of Attorney (original + copy) if submitted via an agent. (7) Preliminary sector approvals if required for regulated commercial activities (e.g., food, medical, educational)."
+  },
+  {
+    "doc_id": "itda_trade_name_clearance_v1",
+    "title": "ITDA Trade Name Non-Confusion Certificate (Shahadat Adam El-Eltibas)",
+    "authority": "ITDA",
+    "source_url": "https://www.itda.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-01-01",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Certificate validity window (typically short-term reservation, e.g., 15 days) must be verified at issuance so it does not expire before GAFI submission."
+    ],
+    "applicable_legal_forms": ["one_person_company", "llc"],
+    "required_documents": [
+      "proposed_trade_names_list",
+      "national_id_or_passport"
+    ],
+    "deadlines_and_renewals": [
+      "Must be obtained BEFORE submitting LLC or One-Person Company incorporation documents to GAFI."
+    ],
+    "keywords": [
+      "ITDA", "Trade Name", "Non-Confusion Certificate", "شهادة عدم الالتباس",
+      "company name reservation", "LLC", "OPC", "GAFI prerequisite"
+    ],
+    "content": "Before incorporating a Limited Liability Company (LLC) or One-Person Company (OPC) at GAFI, founders must obtain a Trade Name Non-Confusion Certificate (شهادة عدم الالتباس) from the Commercial Registry (ITDA or GAFI Commercial Registry counter). It confirms the proposed Arabic/trade name does not conflict with an already registered company."
+  },
+  {
+    "doc_id": "itda_digital_egypt_cr_v1",
+    "title": "Digital Egypt Portal Online Commercial Registry Services",
+    "authority": "DIGITAL_EGYPT",
+    "source_url": "https://digital.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2022-01-01",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Initial first-time incorporation of complex entities still requires GAFI/ITDA verification; Digital Egypt supports extracts, renewals, and data updates for existing registered merchants."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "national_id_or_passport",
+      "commercial_register_number_if_existing"
+    ],
+    "deadlines_and_renewals": [],
+    "keywords": [
+      "Digital Egypt", "مصر الرقمية", "digital.gov.eg", "online commercial register",
+      "extract", "renewal", "مستخرج سجل تجاري"
+    ],
+    "content": "Egypt's official Digital Egypt Portal (https://digital.gov.eg) enables verified citizens with a National ID to request official Commercial Registry extracts (مستخرج رسمي من السجل التجاري), track registry updates, and submit renewal requests electronically without visiting the branch in person."
+  },
+  {
+    "doc_id": "msmeda_law_152_2020_v2",
+    "title": "MSMEDA Small Enterprise Classification, Licensing & Incentives (Law 152/2020)",
+    "authority": "MSMEDA",
+    "source_url": "https://www.msmeda.org.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-07-16",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "For simplified tax treatment, verify how MSMEDA Law 152/2020 classification interacts with Egypt's newer Law No. 6 of 2025 simplified tax regime (up to EGP 20M turnover)."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "national_id_or_passport",
+      "tax_card_or_tax_file_proof",
+      "commercial_register_extract",
+      "lease_or_deed_with_proof_of_date"
+    ],
+    "deadlines_and_renewals": [
+      "MSMEDA classification certificate renewal required periodically to maintain incentive eligibility."
+    ],
+    "keywords": [
+      "MSMEDA", "Law 152 of 2020", "MSMEs", "micro enterprise", "small enterprise",
+      "medium enterprise", "1 million EGP", "50 million EGP", "200 million EGP",
+      "one-stop-shop", "2% customs", "temporary license", "informal economy", "classification certificate"
+    ],
+    "content": "Law No. 152 of 2020 (MSMEs Development Law, replacing Law No. 141 of 2004) is administered by MSMEDA (https://www.msmeda.org.eg). Classification thresholds: Micro Enterprise (< EGP 1M annual turnover, or < EGP 50,000 paid-up capital for newly established projects), Small Enterprise (EGP 1M to < EGP 50M turnover), Medium Enterprise (EGP 50M to EGP 200M turnover). MSMEDA provides One-Stop-Shop units issuing classification certificates, temporary/permanent licenses to formalize informal projects, reduced 2% flat customs on production machinery, exemptions from stamp duties and land/contract registration fees, training support, and state-backed credit guarantees."
+  },
+  {
+    "doc_id": "msmeda_law_141_2004_legacy",
+    "title": "[OUTDATED] Legacy Small Enterprises Development Law No. 141 of 2004",
+    "authority": "MSMEDA",
+    "source_url": "https://www.msmeda.org.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2004-06-01",
+    "version": "1.0-LEGACY",
+    "verification_status": "SUPERSEDED",
+    "superseded_by": "msmeda_law_152_2020_v2",
+    "uncertainty_notes": [
+      "OUTDATED: Repealed and superseded by Law No. 152 of 2020. Do NOT rely on Law 141/2004 definitions or incentives."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "llc"],
+    "required_documents": [],
+    "deadlines_and_renewals": [],
+    "keywords": [
+      "Law 141 of 2004", "superseded", "outdated", "Social Fund for Development", "legacy MSME law"
+    ],
+    "content": "SUPERSEDED LEGISLATION: Law No. 141 of 2004 previously governed small enterprises through the Social Fund for Development. It was formally repealed and replaced by Law No. 152 of 2020 administered by MSMEDA."
+  },
+  {
+    "doc_id": "public_shops_law_154_2019_v2",
+    "title": "Public Shops Operating License Requirements (Law No. 154 of 2019)",
+    "authority": "LOCAL_LICENSING_CENTER",
+    "source_url": "https://www.mld.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2022-12-11",
+    "version": "2.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Inspection and licensing fee schedules vary by governorate, urban vs. rural classification, shop square-meter area, and activity risk class; confirm exact fee at the local municipal Licensing Center (مركز إصدار تراخيص المحال العامة)."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "national_id_or_passport",
+      "lease_or_deed_with_proof_of_date",
+      "tax_card_or_tax_file_proof",
+      "commercial_register_extract",
+      "building_license_or_structural_safety_report",
+      "civil_defense_and_safety_compliance"
+    ],
+    "deadlines_and_renewals": [
+      "Must secure operating license (or file notification for eligible low-risk activities) before opening a physical storefront.",
+      "Temporary licenses for shops in buildings with minor code infractions may be granted for up to 5 years with an approved engineering structural safety report."
+    ],
+    "keywords": [
+      "Law 154 of 2019", "Public Shops Law", "تراخيص المحال العامة", "physical shop",
+      "storefront", "Licensing Center", "municipality", "civil defense", "notification system",
+      "temporary license", "engineering report", "cafe", "restaurant", "retail shop", "workshop"
+    ],
+    "content": "Law No. 154 of 2019 (Public Shops Law, replacing Laws 453/1954 and 371/1956) governs licensing of physical commercial shops, retail storefronts, restaurants, cafes, workshops, and storage spaces through Local Licensing Centers in governorates, municipalities, and New Urban Communities. Low-risk activities may operate under a simplified notification system, whereas higher-risk activities require prior licensing verifying civil defense, occupational health, and public safety conditions. Required documents include National ID, date-stamped lease/deed, Tax Card, Commercial Register extract, and building license (or approved structural safety engineering report for temporary regularization up to 5 years)."
+  },
+  {
+    "doc_id": "nosi_social_insurance_v1",
+    "title": "NOSI Social Insurance Registration for Employers and Business Owners",
+    "authority": "NOSI",
+    "source_url": "https://www.nosi.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-01-01",
+    "version": "1.0",
+    "verification_status": "CONFIRMED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Annual minimum and maximum insurable wage brackets are updated each January under Social Insurance Law No. 148 of 2019; verify current year wage ceilings on nosi.gov.eg."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "commercial_register_extract",
+      "tax_card_or_tax_file_proof",
+      "lease_or_deed_with_proof_of_date",
+      "national_id_or_passport",
+      "nosi_form_1_and_form_2_if_employees"
+    ],
+    "deadlines_and_renewals": [
+      "Mandatory establishment insurance file registration upon hiring employees (and owner enrollment as employer/sole proprietor).",
+      "Monthly social insurance contribution payments and annual Form 2 wage update in January."
+    ],
+    "keywords": [
+      "NOSI", "Social Insurance", "التأمينات الاجتماعية", "Law 148 of 2019",
+      "employer file", "employees", "Form 1", "Form 2", "monthly contributions", "sole proprietor insurance"
+    ],
+    "content": "Under Egypt Social Insurance Law No. 148 of 2019 administered by the National Organization for Social Insurance (NOSI / https://www.nosi.gov.eg), opening an establishment insurance file is mandatory once a business hires employees, and business owners/sole proprietors must register under the employer category. Required documents include Commercial Register extract, Tax Card, date-stamped lease/deed, owner National ID, and employee registration forms (Form 1 / Form 2). Contributions are payable monthly."
+  },
+  {
+    "doc_id": "sector_prior_approvals_v1",
+    "title": "Regulated Business Activities Requiring Prior Sector Approvals",
+    "authority": "SECTOR_REGULATORS",
+    "source_url": "https://www.gafi.gov.eg",
+    "retrieval_date": "2026-12-18",
+    "effective_date": "2020-01-01",
+    "version": "1.0",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "superseded_by": null,
+    "uncertainty_notes": [
+      "Sector-specific technical inspection criteria and fee schedules vary substantially across NFSA (food), Ministry of Health (medical/pharmacy), IDA (industrial), and Ministry of Tourism; always verify exact sub-activity conditions directly with the competent regulator."
+    ],
+    "applicable_legal_forms": ["sole_proprietorship", "one_person_company", "llc"],
+    "required_documents": [
+      "prior_sector_approval_if_regulated",
+      "commercial_register_extract",
+      "lease_or_deed_with_proof_of_date"
+    ],
+    "deadlines_and_renewals": [
+      "Must be checked BEFORE finalizing GAFI/ITDA registration or opening operations for regulated sectors."
+    ],
+    "keywords": [
+      "prior approval", "regulated activity", "NFSA", "food safety", "restaurant",
+      "cafe", "pharmacy", "medical", "clinic", "IDA", "industrial", "manufacturing",
+      "tourism", "educational", "special license"
+    ],
+    "content": "Certain commercial activities in Egypt require prior or specialized regulatory approvals beyond standard GAFI/ITDA/ETA registration: (1) Food manufacturing, restaurants, and cafes require National Food Safety Authority (NFSA) compliance and municipal health approvals. (2) Medical clinics, pharmacies, and health products require Ministry of Health / Egyptian Drug Authority approvals. (3) Manufacturing and industrial workshops require Industrial Development Authority (IDA) registration and industrial license. (4) Tourism, travel agencies, and hospitality require Ministry of Tourism approvals. Because technical checklists vary by sub-activity, unverified local conditions must be explicitly confirmed with the competent authority."
+  }
+]

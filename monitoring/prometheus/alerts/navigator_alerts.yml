@@ -1,0 +1,43 @@
+groups:
+  - name: egypt_navigator_alerts
+    interval: 5s
+    rules:
+      - alert: PromptInjectionDetected
+        expr: (sum(increase(navigator_security_events_total{event_type="prompt_injection"}[5m])) >= 1) or (sum(navigator_security_events_total{event_type="prompt_injection"}) >= 1)
+        for: 5s
+        labels:
+          severity: critical
+          service: egypt-paperwork-navigator
+        annotations:
+          summary: "Prompt injection attempt detected by ComplianceSecurityAgent"
+          description: "At least one prompt-injection event was detected."
+
+      - alert: HighToolErrorRate
+        expr: (sum(increase(navigator_tool_calls_total{status="error"}[5m])) >= 2) or (sum(navigator_tool_calls_total{status="error"}) >= 2)
+        for: 5s
+        labels:
+          severity: warning
+          service: egypt-paperwork-navigator
+        annotations:
+          summary: "Elevated typed tool error count detected"
+          description: "Two or more typed tool calls failed."
+
+      - alert: DataOrLatencyDriftDetected
+        expr: max(navigator_drift_detected) >= 1
+        for: 5s
+        labels:
+          severity: warning
+          service: egypt-paperwork-navigator
+        annotations:
+          summary: "Statistical PSI/KS drift detected in live inputs or latency"
+          description: "DriftDetector flagged at least one monitored feature above PSI/KS thresholds."
+
+      - alert: PortalRejectionSpike
+        expr: (sum(increase(navigator_portal_submissions_total{status=~"rejected|missing_documents"}[10m])) >= 1) or (sum(navigator_portal_submissions_total{status=~"rejected|missing_documents"}) >= 1)
+        for: 5s
+        labels:
+          severity: warning
+          service: egypt-paperwork-navigator
+        annotations:
+          summary: "Simulated Egyptian government portal rejected or paused an application"
+          description: "One or more simulated portal submissions returned REJECTED or MISSING_DOCUMENTS."

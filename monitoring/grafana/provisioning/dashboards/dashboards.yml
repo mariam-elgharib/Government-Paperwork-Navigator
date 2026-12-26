@@ -1,0 +1,12 @@
+apiVersion: 1
+
+providers:
+  - name: EgyptNavigatorDashboards
+    orgId: 1
+    folder: Egypt Navigator
+    type: file
+    disableDeletion: false
+    editable: true
+    updateIntervalSeconds: 15
+    options:
+      path: /var/lib/grafana/dashboards

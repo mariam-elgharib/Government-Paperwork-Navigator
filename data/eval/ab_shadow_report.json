@@ -1,0 +1,142 @@
+{
+  "ab_test": {
+    "v1_baseline": {
+      "n": 8,
+      "exact_match_rate": 0.0,
+      "mean_f1": 0.7579,
+      "avg_latency_ms": 0.052
+    },
+    "v2_reflexion": {
+      "n": 8,
+      "exact_match_rate": 1.0,
+      "mean_f1": 1.0,
+      "avg_latency_ms": 0.098
+    },
+    "z_statistic": 4.0,
+    "p_value": 6.3e-05,
+    "statistically_significant_alpha_0_05": true,
+    "records": [
+      {
+        "case_id": "te01",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.8333,
+        "latency_ms": 0.129
+      },
+      {
+        "case_id": "te02",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.197
+      },
+      {
+        "case_id": "te03",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.6667,
+        "latency_ms": 0.05
+      },
+      {
+        "case_id": "te04",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.092
+      },
+      {
+        "case_id": "te05",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.8333,
+        "latency_ms": 0.044
+      },
+      {
+        "case_id": "te06",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.071
+      },
+      {
+        "case_id": "te07",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.8333,
+        "latency_ms": 0.039
+      },
+      {
+        "case_id": "te08",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.09
+      },
+      {
+        "case_id": "te09",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.7692,
+        "latency_ms": 0.043
+      },
+      {
+        "case_id": "te10",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.09
+      },
+      {
+        "case_id": "te11",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.5714,
+        "latency_ms": 0.042
+      },
+      {
+        "case_id": "te12",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.092
+      },
+      {
+        "case_id": "te13",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.8889,
+        "latency_ms": 0.032
+      },
+      {
+        "case_id": "te14",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.071
+      },
+      {
+        "case_id": "te15",
+        "variant": "v1_baseline",
+        "exact_match": false,
+        "f1": 0.6667,
+        "latency_ms": 0.037
+      },
+      {
+        "case_id": "te16",
+        "variant": "v2_reflexion",
+        "exact_match": true,
+        "f1": 1.0,
+        "latency_ms": 0.079
+      }
+    ]
+  },
+  "shadow_evaluation": {
+    "total_cases": 16,
+    "disagreements": 16,
+    "v2_strictly_better_count": 16,
+    "v1_strictly_better_count": 0,
+    "win_rate_v2_over_v1": 1.0,
+    "avg_latency_overhead_ms": 0.043,
+    "promotion_decision": "PROMOTE_V2"
+  }
+}

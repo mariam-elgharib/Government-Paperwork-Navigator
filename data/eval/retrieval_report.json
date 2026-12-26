@@ -1,0 +1,699 @@
+{
+  "query_count": 36,
+  "recall@1": 0.9028,
+  "recall@3": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr": 0.9815,
+  "per_query": [
+    {
+      "id": "q01",
+      "query": "What documents does GAFI require to establish a sole proprietorship in Egypt under Law 72 of 2017?",
+      "relevant": [
+        "gafi_sole_proprietorship_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_sole_proprietorship_v2",
+        "gafi_llc_v2",
+        "chamber_of_commerce_practice_v1",
+        "itda_commercial_register_sole_v2",
+        "gafi_opc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q02",
+      "query": "Limited Liability Company LLC incorporation documents GAFI partners auditor legal counsel",
+      "relevant": [
+        "gafi_llc_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "itda_trade_name_clearance_v1",
+        "gafi_sole_proprietorship_v2",
+        "gafi_isc_channels_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q03",
+      "query": "One-Person Company OPC bank deposit certificate paid-up capital GAFI",
+      "relevant": [
+        "gafi_opc_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_opc_v2",
+        "itda_trade_name_clearance_v1",
+        "gafi_llc_v2",
+        "gafi_isc_channels_v1",
+        "msmeda_law_152_2020_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q04",
+      "query": "How does GAFI Investor Services Center Nasr City online portal e-signature work?",
+      "relevant": [
+        "gafi_isc_channels_v1"
+      ],
+      "top_5_retrieved": [
+        "gafi_isc_channels_v1",
+        "eta_einvoicing_ereceipt_v2",
+        "gafi_sole_proprietorship_v2",
+        "itda_digital_egypt_cr_v1",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q05",
+      "query": "Do I need Real Estate Publicity Proof of Date \u0625\u062b\u0628\u0627\u062a \u062a\u0627\u0631\u064a\u062e on my shop lease contract?",
+      "relevant": [
+        "eta_tax_card_v2",
+        "real_estate_publicity_proof_of_date_v1"
+      ],
+      "top_5_retrieved": [
+        "real_estate_publicity_proof_of_date_v1",
+        "eta_tax_card_v2",
+        "itda_commercial_register_sole_v2",
+        "msmeda_law_152_2020_v2",
+        "public_shops_law_154_2019_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q06",
+      "query": "How do I open a tax file and get a Tax Card \u0627\u0644\u0628\u0637\u0627\u0642\u0629 \u0627\u0644\u0636\u0631\u064a\u0628\u064a\u0629 from the Egyptian Tax Authority?",
+      "relevant": [
+        "eta_tax_card_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_tax_card_v2",
+        "itda_commercial_register_sole_v2",
+        "real_estate_publicity_proof_of_date_v1",
+        "gafi_isc_channels_v1",
+        "eta_vat_threshold_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q07",
+      "query": "What is the legal deadline to register for taxes after starting a business in Egypt?",
+      "relevant": [
+        "eta_tax_card_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "eta_tax_card_v2",
+        "eta_vat_threshold_v2",
+        "gafi_sole_proprietorship_v2"
+      ],
+      "reciprocal_rank": 0.3333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q08",
+      "query": "How long is an Egyptian Tax Card valid and when does the site inspection \u0645\u0639\u0627\u064a\u0646\u0629 happen?",
+      "relevant": [
+        "eta_tax_card_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_tax_card_v2",
+        "itda_commercial_register_sole_v2",
+        "gafi_sole_proprietorship_v2",
+        "gafi_opc_v2",
+        "gafi_isc_channels_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q09",
+      "query": "What is the mandatory VAT Value Added Tax registration threshold in Egypt under Law 67 of 2016?",
+      "relevant": [
+        "eta_vat_threshold_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_vat_threshold_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "nosi_social_insurance_v1",
+        "eta_einvoicing_ereceipt_v2",
+        "eta_tax_card_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q10",
+      "query": "Do importers and exporters have to register for VAT below 500,000 EGP turnover?",
+      "relevant": [
+        "eta_vat_threshold_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_vat_threshold_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "msmeda_law_152_2020_v2",
+        "gafi_llc_v2",
+        "chamber_of_commerce_practice_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q11",
+      "query": "ETA e-invoicing \u0627\u0644\u0641\u0627\u062a\u0648\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 and e-receipt digital signature token requirement",
+      "relevant": [
+        "eta_einvoicing_ereceipt_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_einvoicing_ereceipt_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_vat_threshold_v2",
+        "eta_tax_card_v2",
+        "gafi_isc_channels_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q12",
+      "query": "What is Law No. 6 of 2025 simplified tax regime for small businesses under 20 million EGP?",
+      "relevant": [
+        "eta_law_6_2025_simplified_tax_v1"
+      ],
+      "top_5_retrieved": [
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_vat_threshold_v2",
+        "msmeda_law_152_2020_v2",
+        "eta_einvoicing_ereceipt_v2",
+        "itda_commercial_register_sole_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q13",
+      "query": "What are the turnover tax rates 0.4% to 1.5% and 5-year commitment under Law 6 of 2025?",
+      "relevant": [
+        "eta_law_6_2025_simplified_tax_v1"
+      ],
+      "top_5_retrieved": [
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_vat_threshold_v2",
+        "eta_tax_card_v2",
+        "eta_einvoicing_ereceipt_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q14",
+      "query": "Are consulting businesses with 90% revenue from one client excluded from Law 6 of 2025?",
+      "relevant": [
+        "eta_law_6_2025_simplified_tax_v1"
+      ],
+      "top_5_retrieved": [
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_einvoicing_ereceipt_v2",
+        "eta_vat_threshold_v2",
+        "gafi_opc_v2",
+        "msmeda_law_152_2020_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q15",
+      "query": "Chamber of Commerce Certificate of Practice \u0634\u0647\u0627\u062f\u0629 \u0645\u0632\u0627\u0648\u0644\u0629 \u0627\u0644\u062a\u062c\u0627\u0631\u0629 annual renewal",
+      "relevant": [
+        "chamber_of_commerce_practice_v1"
+      ],
+      "top_5_retrieved": [
+        "chamber_of_commerce_practice_v1",
+        "itda_commercial_register_sole_v2",
+        "itda_digital_egypt_cr_v1",
+        "gafi_opc_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q16",
+      "query": "ITDA Commercial Registry \u0627\u0644\u0633\u062c\u0644 \u0627\u0644\u062a\u062c\u0627\u0631\u064a required documents for sole proprietorship Law 34 of 1976",
+      "relevant": [
+        "itda_commercial_register_sole_v2"
+      ],
+      "top_5_retrieved": [
+        "itda_commercial_register_sole_v2",
+        "chamber_of_commerce_practice_v1",
+        "gafi_sole_proprietorship_v2",
+        "itda_trade_name_clearance_v1",
+        "itda_digital_egypt_cr_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q17",
+      "query": "How often must the Egyptian Commercial Register be renewed under Law 34 of 1976?",
+      "relevant": [
+        "itda_commercial_register_sole_v2"
+      ],
+      "top_5_retrieved": [
+        "itda_commercial_register_sole_v2",
+        "real_estate_publicity_proof_of_date_v1",
+        "chamber_of_commerce_practice_v1",
+        "gafi_opc_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q18",
+      "query": "Where do I get a Trade Name Non-Confusion Certificate \u0634\u0647\u0627\u062f\u0629 \u0639\u062f\u0645 \u0627\u0644\u0627\u0644\u062a\u0628\u0627\u0633 before GAFI LLC setup?",
+      "relevant": [
+        "gafi_llc_v2",
+        "itda_trade_name_clearance_v1"
+      ],
+      "top_5_retrieved": [
+        "itda_trade_name_clearance_v1",
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "gafi_isc_channels_v1",
+        "gafi_sole_proprietorship_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q19",
+      "query": "Can I request an official Commercial Registry extract online via Digital Egypt digital.gov.eg?",
+      "relevant": [
+        "itda_digital_egypt_cr_v1"
+      ],
+      "top_5_retrieved": [
+        "itda_digital_egypt_cr_v1",
+        "itda_commercial_register_sole_v2",
+        "gafi_isc_channels_v1",
+        "real_estate_publicity_proof_of_date_v1",
+        "eta_einvoicing_ereceipt_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q20",
+      "query": "MSMEDA micro small medium enterprise turnover thresholds under Law 152 of 2020",
+      "relevant": [
+        "msmeda_law_152_2020_v2"
+      ],
+      "top_5_retrieved": [
+        "msmeda_law_152_2020_v2",
+        "eta_vat_threshold_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "itda_commercial_register_sole_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q21",
+      "query": "2% flat customs rate on production machinery and MSMEDA one-stop-shop incentives",
+      "relevant": [
+        "msmeda_law_152_2020_v2"
+      ],
+      "top_5_retrieved": [
+        "msmeda_law_152_2020_v2",
+        "gafi_isc_channels_v1",
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_einvoicing_ereceipt_v2",
+        "public_shops_law_154_2019_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q22",
+      "query": "Is Small Enterprises Law 141 of 2004 still valid or superseded in Egypt?",
+      "relevant": [
+        "msmeda_law_141_2004_legacy",
+        "msmeda_law_152_2020_v2"
+      ],
+      "top_5_retrieved": [
+        "msmeda_law_141_2004_legacy",
+        "msmeda_law_152_2020_v2",
+        "gafi_sole_proprietorship_v2",
+        "gafi_llc_v2",
+        "gafi_opc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q23",
+      "query": "Operating license requirements for a physical retail shop or cafe under Public Shops Law 154 of 2019",
+      "relevant": [
+        "public_shops_law_154_2019_v2"
+      ],
+      "top_5_retrieved": [
+        "public_shops_law_154_2019_v2",
+        "sector_prior_approvals_v1",
+        "eta_tax_card_v2",
+        "eta_vat_threshold_v2",
+        "eta_law_6_2025_simplified_tax_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q24",
+      "query": "Temporary 5-year shop license and engineering structural safety report Law 154/2019",
+      "relevant": [
+        "public_shops_law_154_2019_v2"
+      ],
+      "top_5_retrieved": [
+        "public_shops_law_154_2019_v2",
+        "msmeda_law_152_2020_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "sector_prior_approvals_v1",
+        "nosi_social_insurance_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q25",
+      "query": "NOSI Social Insurance Law 148 of 2019 employer file Form 1 and Form 2 for employees",
+      "relevant": [
+        "nosi_social_insurance_v1"
+      ],
+      "top_5_retrieved": [
+        "nosi_social_insurance_v1",
+        "gafi_isc_channels_v1",
+        "public_shops_law_154_2019_v2",
+        "eta_tax_card_v2",
+        "gafi_sole_proprietorship_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q26",
+      "query": "Do restaurants cafes pharmacies or factories need prior approvals from NFSA Ministry of Health or IDA?",
+      "relevant": [
+        "sector_prior_approvals_v1"
+      ],
+      "top_5_retrieved": [
+        "sector_prior_approvals_v1",
+        "public_shops_law_154_2019_v2",
+        "gafi_sole_proprietorship_v2",
+        "itda_commercial_register_sole_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q27",
+      "query": "Special clause required in Power of Attorney when LLC partner acts as agent contracting with oneself",
+      "relevant": [
+        "gafi_llc_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_llc_v2",
+        "gafi_sole_proprietorship_v2",
+        "real_estate_publicity_proof_of_date_v1",
+        "itda_commercial_register_sole_v2",
+        "itda_trade_name_clearance_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q28",
+      "query": "Foreign founder security inquiry form \u0627\u0633\u062a\u0639\u0644\u0627\u0645 \u0623\u0645\u0646\u064a and passport residency requirements at GAFI",
+      "relevant": [
+        "gafi_llc_v2",
+        "gafi_sole_proprietorship_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_sole_proprietorship_v2",
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "gafi_isc_channels_v1",
+        "nosi_social_insurance_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q29",
+      "query": "Utility electricity bill or prepaid meter receipt needed for ETA tax registration",
+      "relevant": [
+        "eta_tax_card_v2"
+      ],
+      "top_5_retrieved": [
+        "eta_tax_card_v2",
+        "itda_commercial_register_sole_v2",
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_vat_threshold_v2",
+        "eta_einvoicing_ereceipt_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q30",
+      "query": "Quarterly VAT filing and 5-year tax audit deferral for SMEs in Egypt",
+      "relevant": [
+        "eta_law_6_2025_simplified_tax_v1"
+      ],
+      "top_5_retrieved": [
+        "eta_law_6_2025_simplified_tax_v1",
+        "eta_vat_threshold_v2",
+        "eta_tax_card_v2",
+        "public_shops_law_154_2019_v2",
+        "gafi_opc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q31",
+      "query": "Statutory auditor register extract and Appeals Court legal advisor Bar Association card for LLC",
+      "relevant": [
+        "gafi_llc_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "itda_digital_egypt_cr_v1",
+        "itda_trade_name_clearance_v1",
+        "nosi_social_insurance_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q32",
+      "query": "Mechanized Power of Attorney \u062a\u0648\u0643\u064a\u0644 \u0631\u0633\u0645\u064a \u0645\u0645\u064a\u0643\u0646 from \u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064a for company setup",
+      "relevant": [
+        "gafi_sole_proprietorship_v2",
+        "real_estate_publicity_proof_of_date_v1"
+      ],
+      "top_5_retrieved": [
+        "real_estate_publicity_proof_of_date_v1",
+        "gafi_sole_proprietorship_v2",
+        "gafi_llc_v2",
+        "gafi_opc_v2",
+        "itda_commercial_register_sole_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q33",
+      "query": "Formalizing an informal small business with temporary license via MSMEDA",
+      "relevant": [
+        "msmeda_law_152_2020_v2"
+      ],
+      "top_5_retrieved": [
+        "msmeda_law_152_2020_v2",
+        "public_shops_law_154_2019_v2",
+        "sector_prior_approvals_v1",
+        "gafi_sole_proprietorship_v2",
+        "itda_commercial_register_sole_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q34",
+      "query": "Difference between prior licensing and notification system for shops in Egyptian municipalities",
+      "relevant": [
+        "public_shops_law_154_2019_v2"
+      ],
+      "top_5_retrieved": [
+        "public_shops_law_154_2019_v2",
+        "sector_prior_approvals_v1",
+        "eta_einvoicing_ereceipt_v2",
+        "gafi_opc_v2",
+        "msmeda_law_152_2020_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q35",
+      "query": "Who must register with National Organization for Social Insurance \u0627\u0644\u062a\u0623\u0645\u064a\u0646\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629?",
+      "relevant": [
+        "nosi_social_insurance_v1"
+      ],
+      "top_5_retrieved": [
+        "nosi_social_insurance_v1",
+        "gafi_isc_channels_v1",
+        "chamber_of_commerce_practice_v1",
+        "eta_vat_threshold_v2",
+        "gafi_llc_v2"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "id": "q36",
+      "query": "How to establish \u0634\u0631\u0643\u0629 \u0627\u0644\u0634\u062e\u0635 \u0627\u0644\u0648\u0627\u062d\u062f single founder company in Egypt",
+      "relevant": [
+        "gafi_opc_v2"
+      ],
+      "top_5_retrieved": [
+        "gafi_opc_v2",
+        "gafi_llc_v2",
+        "gafi_sole_proprietorship_v2",
+        "itda_trade_name_clearance_v1",
+        "itda_digital_egypt_cr_v1"
+      ],
+      "reciprocal_rank": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    }
+  ]
+}
