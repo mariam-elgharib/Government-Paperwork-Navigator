@@ -31,3 +31,7 @@ venv/
 # Local logs & backup archives
 *.log
 *_backup_*.zip
+
+docs/*.pdf
+docs/*.pptx
+docs/PROJECT_DOCUMENTATION.md
